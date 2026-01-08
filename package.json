@@ -1,0 +1,23 @@
+{
+  "name": "pocket-hook-form",
+  "version": "0.0.23",
+  "description": "pocket-store base hook form",
+  "keywords": [
+    "hook-form",
+    "react-hook-form",
+    "react"
+  ],
+  "license": "MIT",
+  "author": "kayda <nhh.tcp@gmail.com>",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "pocket-state": ">=0.1.0"
+  },
+  "dependencies": {
+    "pocket-state": ">=0.1.0"
+  }
+}
